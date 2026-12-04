@@ -1,7 +1,7 @@
 # Enoch Lee: computational engineering portfolio
 
 Personal portfolio website built with Next.js, React, TypeScript, Tailwind CSS and Framer Motion.
-It is exported as a static site, so it is fast, needs no server and can be hosted free on Vercel.
+It is exported as a static site, so it is fast, needs no server and is hosted free on GitHub Pages at <https://leeinlordenoch.github.io>.
 
 - **Homepage**: hero, selected projects, about, research and publications, technical skills (with a methods index), education and experience, contact.
 - **Project pages** (`/projects/<slug>/`): an eight-part structure for every project: overview, engineering problem, methodology and theory, computational implementation, results, engineering implications, and technical skills and tools.
@@ -34,23 +34,38 @@ Other commands:
 | `npm run check` | Type-checks, lints and builds; run this before pushing |
 | `npm run placeholders` | Lists every placeholder still waiting for content |
 
-## 2. Put it online with Vercel
+## 2. How the site is published
 
-The site is already set up for Vercel; you do not need a custom domain.
+The live site is **<https://leeinlordenoch.github.io>**, hosted on GitHub Pages.
 
-1. Push this repository to GitHub (it may be private).
-2. Go to <https://vercel.com>, sign in with GitHub and choose **Add New… → Project**.
-3. Import the repository. Vercel detects Next.js automatically; leave the build settings as they are.
-4. Click **Deploy**. After a minute you get an address such as `https://enoch-lee-portfolio.vercel.app`.
-5. In the Vercel project, open **Settings → Environment Variables** and add
-   `NEXT_PUBLIC_SITE_URL` with that address (for example `https://enoch-lee-portfolio.vercel.app`), then redeploy
-   from the **Deployments** tab. This makes link previews, the sitemap and search engine metadata use the right address.
+Publishing is automatic. Every push to the `main` branch runs `.github/workflows/deploy.yml`, which installs the
+dependencies, builds the static site and publishes the `out/` folder. Progress and any errors appear in the
+repository's **Actions** tab; a deploy takes about two minutes.
 
-From then on, every push to the `main` branch redeploys the site automatically, and every other branch gets its own preview link.
+Settings this relies on (already done):
 
-**Custom domain (optional, later):** in Vercel open **Settings → Domains**, add the domain and follow the DNS instructions, then update `NEXT_PUBLIC_SITE_URL`.
+- The repository is named `leeinlordenoch.github.io` and is public (required for Pages on a free account).
+- **Settings → Pages → Source** is set to **GitHub Actions**.
 
-**Other hosts:** `npm run build` produces plain HTML, CSS and JavaScript in `out/`, which any static host (GitHub Pages, Netlify, Cloudflare Pages) can serve.
+To edit and publish from your own computer:
+
+```bash
+git pull                 # get the latest version
+npm install              # first time, or after dependencies change
+npm run dev              # preview at http://localhost:3000 while editing
+npm run check            # type-check, lint and build before publishing
+git add -A && git commit -m "Describe the change" && git push
+```
+
+You can also edit a file directly on github.com (open it and click the pencil icon); committing the change publishes it.
+
+**Custom domain (optional):** in **Settings → Pages → Custom domain**, enter the domain and follow GitHub's DNS
+instructions. Then change `NEXT_PUBLIC_SITE_URL` in `.github/workflows/deploy.yml` and the fallback `url` in
+`src/content/site.ts` to the new address.
+
+**Other hosts:** `npm run build` produces plain HTML, CSS and JavaScript in `out/`, which any static host can serve.
+Vercel also works: import the repository at <https://vercel.com>, keep the default settings, and set
+`NEXT_PUBLIC_SITE_URL` to the Vercel address. Use one host only, so there is a single address to share.
 
 ## 3. Project structure
 

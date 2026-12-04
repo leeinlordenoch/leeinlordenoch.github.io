@@ -11,10 +11,10 @@ export const site = {
 
   /**
    * Public URL of the deployed site, used for link previews, the sitemap and
-   * search engines. Set NEXT_PUBLIC_SITE_URL in Vercel (or edit the fallback)
-   * once you know your address, e.g. https://enoch-lee.vercel.app
+   * search engines. If the address changes (e.g. a custom domain), update
+   * NEXT_PUBLIC_SITE_URL in .github/workflows/deploy.yml and this fallback.
    */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://enoch-lee-portfolio.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://leeinlordenoch.github.io",
 
   description:
     "Computational engineering portfolio of Enoch Lee, PhD researcher at the University of Cambridge: finite element analysis, structural optimisation, probabilistic machine learning and structural reliability.",
