@@ -67,9 +67,9 @@ const project: Project = {
       {
         type: "gallery",
         items: [
-          { src: "/images/projects/weldless-pile-connector/exploded_view.png", alt: "Connection exploded view", caption: "Exploded view of connector" },
-          { src: "/images/projects/weldless-pile-connector/assembly.jpg", alt: "Connection assembly.", caption: "Assembled connector" },
-          {  src: "/images/projects/weldless-pile-connector/fe_modelling_BC.png", alt: "Boundary conditions and loading", caption: "Boundary conditions and loading." },
+          { src: "/images/projects/weldless-pile-connector/exploded_view.png", alt: "Connection exploded view", caption: "Exploded view of connector", kind: "result" },
+          { src: "/images/projects/weldless-pile-connector/assembly.jpg", alt: "Connection assembly.", caption: "Assembled connector", kind: "result" },
+          { src: "/images/projects/weldless-pile-connector/fe_modelling_BC.png", alt: "Boundary conditions and loading", caption: "Boundary conditions and loading.", kind: "result" },
         ],
       }
     ],
