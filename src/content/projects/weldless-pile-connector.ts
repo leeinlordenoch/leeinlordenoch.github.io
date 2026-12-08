@@ -67,15 +67,11 @@ const project: Project = {
       {
         type: "gallery",
         items: [
-          { alt: "Connection geometry or FE model", caption: "Model geometry." },
-          { alt: "Finite element mesh of the connection", caption: "Finite element mesh." },
-          { alt: "Boundary conditions and loading", caption: "Boundary conditions and loading." },
+          { src: "/images/projects/weldless-pile-connector/exploded_view.png", alt: "Connection exploded view", caption: "Exploded view of connector" },
+          { src: "/images/projects/weldless-pile-connector/assembly.jpg", alt: "Connection assembly.", caption: "Assembled connector" },
+          {  src: "/images/projects/weldless-pile-connector/fe_modelling_BC.png", alt: "Boundary conditions and loading", caption: "Boundary conditions and loading." },
         ],
-      },
-      {
-        type: "todo",
-        text: "[TO SUPPLY: model description and images, if they are cleared for public release.]",
-      },
+      }
     ],
     results: [
       {
