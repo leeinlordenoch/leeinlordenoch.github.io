@@ -74,8 +74,20 @@ export function Gallery({ items, caption, numbers }: { items: GalleryItem[]; cap
         {visible.map(({ item, n }) => (
           <div key={item.caption}>
             {item.src ? (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img src={item.src} alt={item.alt} className="block w-full rounded-md border border-rule bg-white" loading="lazy" />
+              item.src.toLowerCase().endsWith(".mp4") ? (
+                <video
+                  src={item.src}
+                  aria-label={item.alt}
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  className="block w-full rounded-md border border-rule bg-white"
+                />
+              ) : (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={item.src} alt={item.alt} className="block w-full rounded-md border border-rule bg-white" loading="lazy" />
+              )
             ) : (
               <div className="ui flex aspect-[4/3] items-center justify-center rounded-md border border-dashed border-[#c9a24a] bg-[#fffaf0] p-4 text-center text-caption text-[#6b4f12]">
                 <span>
