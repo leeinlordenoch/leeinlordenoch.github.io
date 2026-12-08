@@ -77,9 +77,9 @@ const project: Project = {
       {
         type: "gallery",
         items: [
-          { alt: "Von Mises stress contours at the governing load case", caption: "Stress contours at the governing load case." },
-          { alt: "Deformed shape of the connection", caption: "Deformed shape." },
-          { alt: "Load–displacement response", caption: "Load–displacement response." },
+          { src: "/images/projects/weldless-pile-connector/bending_major_vid.mp4", alt: "Bending major animation", caption: "Bending about major axis", kind: "result" },
+          { src: "/images/projects/weldless-pile-connector/minor_bending_vid.mp4", alt: "Bending minor animation.", caption: "Bending about minor axis", kind: "result" },
+          { src: "/images/projects/weldless-pile-connector/moment_rotation.jpg", alt: "Moment rotation response", caption: "Moment rotation response", kind: "result" },
         ],
       },
       {
