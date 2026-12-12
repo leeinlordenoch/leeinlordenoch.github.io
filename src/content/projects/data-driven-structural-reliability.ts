@@ -7,7 +7,7 @@ const project: Project = {
   title: "Data-driven structural design and reliability",
   categories: ["Machine learning", "Structural engineering", "Uncertainty quantification"],
   summary:
-    "Quantifying how far machine learning predictions can be trusted when they are used to design structures, by combining probabilistic surrogate models with structural reliability theory.",
+    "Quantifying how far machine learning predictions can be trusted when they are used to design structures, by developing a reliability metric for validating a quantile prediction.",
   context: "PhD research, University of Cambridge",
   period: "2024 – present",
   supervisors: ["Dr Jurgen Becque"],
