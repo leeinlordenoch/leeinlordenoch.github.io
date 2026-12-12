@@ -7,7 +7,7 @@ const project: Project = {
   title: "Data-driven approach to bolted connection design",
   categories: ["Data science", "Structural engineering", "Machine learning"],
   summary:
-    "Predicting the resistance of bolted connections in cold-formed steel from geometric and material parameters with a Gaussian Process Regressor, with prediction uncertainty that remains code-compliant under sparse data and extrapolation.",
+    "Generalising Eurocode design procedure with Gaussian Processes. Predicting the resistance of bolted connections in cold-formed steel from geometric and material parameters, with prediction uncertainty that remains code-compliant under sparse data and extrapolation.",
   context: "PhD research, University of Cambridge",
   period: "2024 – present",
   supervisors: ["Dr Jurgen Becque"],
